@@ -107,3 +107,9 @@ OK S
   different bounds.
 - Servo step rate is coupled to the report period (`p <ms>`), not
   independently configurable.
+
+## Note on commit history
+
+This repository was migrated from a private repository. The commit dates
+approximate the period of the actual work on the project (June-September 2026,
+as part of the "C++ for Military Tech" course) and are not exact timestamps.
